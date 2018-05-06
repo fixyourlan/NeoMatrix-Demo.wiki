@@ -1,5 +1,5 @@
 Welcome to the NeoMatrix-Demo wiki!
 
-![]( NeoMatrix-Demo/Images/ESP8266 Dev Board.jpg )
+![]( https://github.com/fixyourlan/NeoMatrix-Demo/blob/master/Images/NeoMatrix.jpg )
 
 
